@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kapoors-cafe-jayanagar-website/static/css/main.d87b288a.css",
+    "main.js": "/kapoors-cafe-jayanagar-website/static/js/main.b213869d.js",
+    "index.html": "/kapoors-cafe-jayanagar-website/index.html",
+    "main.d87b288a.css.map": "/kapoors-cafe-jayanagar-website/static/css/main.d87b288a.css.map",
+    "main.b213869d.js.map": "/kapoors-cafe-jayanagar-website/static/js/main.b213869d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d87b288a.css",
+    "static/js/main.b213869d.js"
+  ]
+}
